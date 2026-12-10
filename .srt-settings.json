@@ -1,17 +1,24 @@
 {
   "network": {
     "allowedDomains": [
+      "*.duckduckgo.com",
+      "*.github.com",
+      "*.janestreet.com",
+      "*.npmjs.org",
+      "*.oxcaml.org",
+      "api.github.com",
+      "duckduckgo.com",
       "github.com",
-        "*.github.com",
-        "api.github.com",
-        "*.npmjs.org"
+      "janestreet.com",
+      "oxcaml.org"
     ],
     "deniedDomains": [],
     "httpProxyPort": 8888,
     "allowUnixSockets": [
       "/var/run/docker.sock",
       "/var/folders/4k/*",
-      "/private/var/folders/4k/*"
+      "/private/var/folders/4k/*",
+      "./_build/.rpc/dune"
     ],
     "allowLocalBinding": true
   },
@@ -57,7 +64,21 @@
       "backup.sql",
       "*.dump"
     ],
-    "allowWrite": [".", "src/", "test/", "/tmp", "/private/tmp", "~/.emacs.d/ellama/deep-research", "~/.npm", "~/Library/Application Support/Google/Chrome for Testing", "/private/var/folders/4k", "/var/folders/4k", "~/.emacs.d/ellama/code-review"],
+    "allowWrite": [
+      ".",
+      "/private/tmp",
+      "/private/var/folders/4k",
+      "/tmp",
+      "/var/folders/4k",
+      "src/",
+      "test/",
+      "~/.emacs.d/ellama/code-review",
+      "~/.emacs.d/ellama/deep-research",
+      "~/.emacs.d/ellama/sandwalk",
+      "~/.emacs.d/ellama/tmp",
+      "~/.npm",
+      "~/Library/Application Support/Google/Chrome for Testing"
+    ],
     "denyWrite": [
       "~/.srt-settings.json",
       "~/dotfiles/.srt-settings.json",
