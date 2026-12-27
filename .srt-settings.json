@@ -6,9 +6,12 @@
       "*.janestreet.com",
       "*.npmjs.org",
       "*.oxcaml.org",
+      "api.exa.ai",
       "api.github.com",
+      "api.tavily.com",
       "duckduckgo.com",
       "github.com",
+      "google.serper.dev",
       "janestreet.com",
       "oxcaml.org"
     ],
@@ -16,6 +19,7 @@
     "httpProxyPort": 8888,
     "allowUnixSockets": [
       "/var/run/docker.sock",
+      "/Users/sergeykostyaev/.docker/run/docker.sock",
       "/var/folders/4k/*",
       "/private/var/folders/4k/*",
       "./_build/.rpc/dune"
@@ -42,7 +46,6 @@
       "kubeconfig",
       "*-secret.yaml",
       "secrets.yaml",
-      "~/.docker/",
       "*.pem",
       "*.key",
       "*.p12",
@@ -72,12 +75,16 @@
       "/var/folders/4k",
       "src/",
       "test/",
+      "~/.cache/huggingface",
+      "~/.cache/uv",
       "~/.emacs.d/ellama/code-review",
       "~/.emacs.d/ellama/deep-research",
       "~/.emacs.d/ellama/sandwalk",
       "~/.emacs.d/ellama/tmp",
       "~/.npm",
-      "~/Library/Application Support/Google/Chrome for Testing"
+      "~/.Trash",
+      "~/Library/Application Support/Google/Chrome for Testing",
+      "~/Library/Application Support/sandwalk"
     ],
     "denyWrite": [
       "~/.srt-settings.json",
@@ -98,7 +105,6 @@
       "kubeconfig",
       "*-secret.yaml",
       "secrets.yaml",
-      "~/.docker/",
       "*.pem",
       "*.key",
       "*.p12",
